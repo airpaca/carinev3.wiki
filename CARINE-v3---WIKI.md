@@ -7,6 +7,9 @@ Pour démarrer l'appli il faut donc aller sur http://[host]:[port]/raster/
 
 
 # Notes diverses
+
+**Reste des mots de p dans carinev3/settings.py**
+
 Avoir un dossier raster source
 
 DIR_RASTER = Chemin d'accès vers raster source.
