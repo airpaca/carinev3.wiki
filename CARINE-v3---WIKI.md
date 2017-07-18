@@ -1,6 +1,9 @@
 # Fonctionnement de Django
 Va lire le fichier des url de carinev3/urls.py
+
 Ce fichier revoie également à d'autres url dont la première est le dossier raster/urls.py et qui liste la pag d'index de l'application.
+
+Pour démarrer l'appli il faut donc aller sur http://host:port/raster/
 
 
 # Notes diverses
