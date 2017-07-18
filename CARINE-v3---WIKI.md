@@ -1,3 +1,9 @@
+# Fonctionnement de Django
+Va lire le fichier des url de carinev3/urls.py
+Ce fichier revoie également à d'autres url dont la première est le dossier raster/urls.py et qui liste la pag d'index de l'application.
+
+
+# Notes diverses
 Avoir un dossier raster source
 
 DIR_RASTER = Chemin d'accès vers raster source.
